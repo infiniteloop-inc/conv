@@ -1,14 +1,16 @@
 {
-    "name": "howyi/conv",
+    "name": "infiniteloop/conv",
     "description": "Generate MySQL migration queries from actual DB and DDL",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
-            "name":  "Hayashi Takuya",
-            "email": "howyi.lq@gmail.com"
+            "name":  "Hayashi Takuya"
         }
     ],
+    "replace": {
+        "howyi/conv": "self.version"
+    },
     "scripts": {
         "test": "phpunit",
         "stan": "phpstan analyse",
