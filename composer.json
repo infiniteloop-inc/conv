@@ -1,5 +1,5 @@
 {
-    "name": "infiniteloop/conv",
+    "name": "infiniteloop-inc/conv",
     "description": "Generate MySQL migration queries from actual DB and DDL",
     "type": "library",
     "license": "MIT",
