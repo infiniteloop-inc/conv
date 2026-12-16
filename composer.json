@@ -8,9 +8,6 @@
             "name":  "Hayashi Takuya"
         }
     ],
-    "replace": {
-        "howyi/conv": "self.version"
-    },
     "scripts": {
         "test": "phpunit",
         "stan": "phpstan analyse",
