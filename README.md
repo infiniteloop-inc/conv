@@ -6,7 +6,7 @@ Core package for [howyi/conv-laravel](https://github.com/howyi/conv-laravel)
 Generate MySQL migration queries from actual DB and DDL  
 
 ```
-composer require infiniteloop/conv --dev
+composer require infiniteloop-inc/conv --dev
 ```
 
 #### Query sample
